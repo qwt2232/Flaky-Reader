@@ -1,0 +1,6 @@
+{
+  "name": "Flaky Reads",
+  "description": "Editorial author services — honest beta reading, developmental and line editing, proofreading, and ghostwriting crafted to help every story shine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

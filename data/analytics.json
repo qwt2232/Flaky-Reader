@@ -1,0 +1,147 @@
+{
+  "startedAt": "2026-12-16T09:40:07.745Z",
+  "totalVisits": 1,
+  "totalPageViews": 12,
+  "dailyUniqueVisitors": {
+    "2026-12-16": [
+      "ef5de85504f2d076"
+    ]
+  },
+  "pages": {
+    "home": 6,
+    "contact": 3,
+    "portfolio": 2,
+    "about": 1
+  },
+  "sources": {
+    "Google": 1
+  },
+  "buttons": {
+    "Theme: Light": 2,
+    "Theme: Dark": 2
+  },
+  "submissions": {
+    "submitted": 0,
+    "validation_error": 0,
+    "delivery_error": 0,
+    "byService": {}
+  },
+  "recentActivity": [
+    {
+      "id": "evt-1797416508747-x8q8",
+      "timestamp": "2026-12-16T10:21:48.747Z",
+      "type": "button_click",
+      "page": "home",
+      "source": "Google",
+      "detail": "Theme: Dark (footer)"
+    },
+    {
+      "id": "evt-1797416508697-lntc",
+      "timestamp": "2026-12-16T10:21:48.697Z",
+      "type": "button_click",
+      "page": "home",
+      "source": "Google",
+      "detail": "Theme: Light (footer)"
+    },
+    {
+      "id": "evt-1797414451239-bg4q",
+      "timestamp": "2026-12-16T09:47:31.239Z",
+      "type": "page_view",
+      "page": "home",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414444895-pj7q",
+      "timestamp": "2026-12-16T09:47:24.895Z",
+      "type": "page_view",
+      "page": "contact",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414396038-2hok",
+      "timestamp": "2026-12-16T09:46:36.038Z",
+      "type": "button_click",
+      "page": "home",
+      "source": "Google",
+      "detail": "Theme: Dark (hero_bar)"
+    },
+    {
+      "id": "evt-1797414394340-2ah1",
+      "timestamp": "2026-12-16T09:46:34.340Z",
+      "type": "button_click",
+      "page": "home",
+      "source": "Google",
+      "detail": "Theme: Light (hero_bar)"
+    },
+    {
+      "id": "evt-1797414373994-8cw1",
+      "timestamp": "2026-12-16T09:46:13.994Z",
+      "type": "page_view",
+      "page": "home",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414369907-o4ih",
+      "timestamp": "2026-12-16T09:46:09.907Z",
+      "type": "page_view",
+      "page": "home",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414242904-bb9g",
+      "timestamp": "2026-12-16T09:44:02.904Z",
+      "type": "page_view",
+      "page": "home",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414241652-h9uj",
+      "timestamp": "2026-12-16T09:44:01.652Z",
+      "type": "page_view",
+      "page": "about",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414238612-vmdq",
+      "timestamp": "2026-12-16T09:43:58.612Z",
+      "type": "page_view",
+      "page": "portfolio",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414231711-ravk",
+      "timestamp": "2026-12-16T09:43:51.711Z",
+      "type": "page_view",
+      "page": "contact",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414230282-k7gb",
+      "timestamp": "2026-12-16T09:43:50.282Z",
+      "type": "page_view",
+      "page": "portfolio",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414229115-5o21",
+      "timestamp": "2026-12-16T09:43:49.115Z",
+      "type": "page_view",
+      "page": "contact",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414062723-kmwx",
+      "timestamp": "2026-12-16T09:41:02.723Z",
+      "type": "page_view",
+      "page": "home",
+      "source": "Google"
+    },
+    {
+      "id": "evt-1797414007746-m08x",
+      "timestamp": "2026-12-16T09:40:07.746Z",
+      "type": "visit",
+      "page": "home",
+      "source": "Google"
+    }
+  ]
+}
